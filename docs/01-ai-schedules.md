@@ -2,9 +2,11 @@
 
 ## Introduction
 
-Event schedules are the backbone of every successful event. Whether you are planning a wedding, a conference, or a festival, the schedule tells everyone where to be, what to do, and when to do it. Writing a schedule by hand takes hours. You have to list every vendor, every speaker, every break, and every transition. You have to check that nothing overlaps. You have to send it to your team and then update it when something changes.
+Event schedules are the backbone of every successful event. Whether you're planning a wedding, a conference, or a festival, the schedule tells everyone where to be, what to do, and when to do it. Writing one by hand takes hours. You list every vendor, every speaker, every break, and every transition. Then you check for overlaps, send it to your team, and rewrite it when something changes.
 
-This guide shows you how to use AI to draft event schedules quickly, clearly, and with less stress. You do not need to be technical. You do not need expensive software. You just need a conversation with an AI assistant and a willingness to review its work.
+This guide will walk you through using AI to draft your event schedules quickly and with much less stress. You don't need to be technical. You don't need expensive software. You just need a conversation with an AI assistant and a little time to review what it comes up with.
+
+Think of AI as a helpful friend who can take your messy event notes and turn them into a clean, organized schedule in seconds. You still review everything — and you should — but the heavy lifting is done for you.
 
 ## Why Use AI for Schedules
 
@@ -149,7 +151,7 @@ Copy this into a spreadsheet and adjust the rows for your event.
 - **No buffer time:** Schedule five to ten minutes between sessions for transitions.
 - **Ignoring load-in:** Vendors need time to set up before doors open.
 - **No backup plan:** If a speaker cancels, what happens to that time slot?
-- **Forgeting breaks:** Staff working long events need meal and rest breaks.
+- **Forgetting breaks:** Staff working long events need meal and rest breaks.
 - **Not sharing early:** Send the schedule to vendors at least one week before the event.
 
 ## When to Use AI vs. When to Do It Yourself
@@ -170,7 +172,9 @@ Do it yourself (or with a team member) for:
 
 ## Conclusion
 
-AI makes event scheduling faster and less painful. It gives you a first draft in seconds instead of hours. You still need to review and adjust, but the heavy lifting is done for you. Start with one event, try the prompt in this guide, and see how much time you save.
+AI makes event scheduling faster and less painful. You get a first draft in seconds instead of hours. You still need to review and adjust, but the blank-page staring is gone.
+
+Start with one event this week. Try the prompt in this guide, replace the example details with your own, and see how much time you save. Your future self will thank you.
 
 For more guides in this series, see:
 - [AI for Vendor Contracts](./02-ai-vendor-contracts.md)

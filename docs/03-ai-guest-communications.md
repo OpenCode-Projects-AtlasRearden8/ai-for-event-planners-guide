@@ -2,9 +2,11 @@
 
 ## Introduction
 
-Guest communication is one of the most time-consuming parts of event planning. From save-the-dates to thank-you notes, you need to send multiple messages to multiple people at different stages. You have to track who you have contacted, what you said, and who has responded. Doing this by hand leads to missed messages, duplicate emails, and stressed planners.
+Guest communication is one of the most time-consuming parts of event planning. From save-the-dates to thank-you notes, you need to send multiple messages to multiple people at different stages. You have to track who you have contacted, what you said, and who has responded. Doing this by hand leads to missed messages, duplicate emails, and stressed planners — especially when you're trying to be warm and thorough at the same time.
 
-This guide shows you how to use AI to draft guest communications quickly, personalize them at scale, and stay organized. You do not need marketing software or a communications degree. You just need an AI assistant and a simple system.
+This guide will walk you through using AI to draft guest communications quickly, personalize them at scale, and stay organized. You don't need marketing software or a communications degree. You just need an AI assistant and a simple system.
+
+Think of AI as a friendly helper who can draft your save-the-dates and thank-you notes in minutes, leaving you free to add your personal touch wherever it matters most.
 
 ## Why Use AI for Guest Communications
 
@@ -13,7 +15,7 @@ Most event planners today handle guest communication in one of two ways:
 1. **Email merge from a spreadsheet:** This works for bulk messages, but personalizing each message takes time. You have to write unique greetings, track RSVPs, and manage bounce-backs.
 2. **Handwritten or individually typed notes:** This is thorough but takes hours for a guest list of 100 or more people.
 
-AI changes this workflow. You can draft a base message once, then ask the AI to personalize it for different guest segments. You can generate save-the-dates, RSVP requests, reminders, and thank-you notes in the time it would normally take to write one.
+AI changes this workflow. You can draft a base message once, then ask the AI to personalize it for different guest segments. You can generate save-the-dates, RSVP requests, reminders, and thank-you notes in the time it would normally take to write one — and still have your personal touch in every message.
 
 AI is especially helpful for:
 
@@ -234,7 +236,9 @@ Do it yourself (or with your planning team) for:
 
 ## Conclusion
 
-AI makes guest communication faster and less overwhelming. You get a professional draft in minutes instead of staring at a blank page. You still need to add your personal touch and review before sending, but AI handles the heavy lifting of wording and structure. Start with save-the-dates this week, try the prompt in this guide, and see how much time you save.
+AI makes guest communication faster and less overwhelming. You get a professional draft in minutes instead of staring at a blank page. You still need to add your personal touch and review before sending, but AI handles the heavy lifting of wording and structure.
+
+Start with save-the-dates this week. Try the prompt in this guide, replace the example details with your own, and see how much time you save. Your future self will thank you.
 
 For more guides in this series, see:
 - [AI for Event Schedules](./01-ai-schedules.md)

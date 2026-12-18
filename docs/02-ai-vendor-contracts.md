@@ -4,7 +4,9 @@
 
 Vendor contracts are the foundation of any event. Caterers, venues, photographers, florists, and rental companies all require agreements that spell out what will be provided, how much it will cost, and what happens if things go wrong. Writing contracts from scratch takes hours of legal research and editing. Most event planners either pay expensive lawyers to draft contracts or use templates they find online without fully understanding them.
 
-This guide shows you how to use AI to draft solid vendor contracts quickly, customize them for your specific vendors, and avoid common pitfalls. You do not need a law degree. You do not need to pay for expensive software. You just need an AI assistant and attention to detail.
+This guide will walk you through using AI to draft solid vendor contracts quickly, customize them for your specific vendors, and avoid common pitfalls. You do not need a law degree. You do not need to pay for expensive software. You just need an AI assistant and attention to detail.
+
+Think of AI as a friend who can help you turn your vendor conversations into a proper contract — saving you time and money while you still get to review everything before it's signed.
 
 ## Why Use AI for Contracts
 
@@ -13,9 +15,9 @@ Most event planners today handle contracts in one of two ways:
 1. **Copy-paste templates from the internet:** These often miss event-specific details, contain clauses that do not apply, or are not enforceable in your jurisdiction.
 2. **Hire a lawyer:** This costs $3,000 to $10,000 per event, which most small planners cannot afford.
 
-AI offers a third path. You can draft a first version of a contract in minutes, customized to your vendor and event. You then review it, add or remove clauses, and send it to the vendor for negotiation. This reduces legal costs and gives you a contract that reflects your event's reality.
+AI offers a third path. You can draft a first version of a contract in minutes, customized to your vendor and event. You then review it, add or remove clauses, and send it to the vendor for negotiation. This reduces legal costs and gives you a contract that reflects your event's reality — without the steep learning curve or price tag.
 
-AI is not a substitute for legal advice. It cannot give you legal opinions or guarantee enforceability. But it can save you dozens of hours of blank-page staring and help you ask better questions when you do consult a lawyer.
+AI is not a substitute for legal advice. Always have a qualified attorney review any contract before you sign it, especially for high-value vendors or complex arrangements. But AI can save you dozens of hours of blank-page staring and help you ask better questions when you do consult a lawyer.
 
 ## What AI Can Do for Contracts
 
@@ -210,7 +212,9 @@ Hire a lawyer for:
 
 ## Conclusion
 
-AI makes contract drafting faster, cheaper, and more transparent. You get a professional-looking draft in minutes instead of hours of blank-page work. You still need to review and negotiate, and a lawyer should finalize high-stakes contracts, but AI handles the heavy lifting of formatting and standard language. Start with one vendor contract this week, try the prompt in this guide, and see how much time you save.
+AI makes contract drafting faster, cheaper, and more transparent. You get a professional-looking draft in minutes instead of hours of blank-page work. You still need to review and negotiate, and a lawyer should finalize high-stakes contracts, but AI handles the heavy lifting of formatting and standard language.
+
+Start with one vendor contract this week. Try the prompt in this guide, replace the example details with your own, and see how much time you save. Your future self will thank you.
 
 For more guides in this series, see:
 - [AI for Event Schedules](./01-ai-schedules.md)

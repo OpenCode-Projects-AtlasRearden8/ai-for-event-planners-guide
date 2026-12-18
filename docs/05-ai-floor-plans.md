@@ -2,9 +2,11 @@
 
 ## Introduction
 
-Floor plans are essential for any event with physical space. Whether you are arranging tables for a wedding, exhibitor booths for a conference, or vendor stalls for a festival, the layout affects flow, safety, experience, and sales. Drawing a floor plan by hand takes design software skills or hours of graph paper. Many planners hire a designer ($500-$2,000) or use complex software with steep learning curves.
+Floor plans are essential for any event with physical space. Whether you're arranging tables for a wedding, exhibitor booths for a conference, or vendor stalls for a festival, the layout affects flow, safety, experience, and sales. Drawing a floor plan by hand takes design software skills or hours of graph paper — and hiring a designer can cost $500 to $2,000.
 
-This guide shows you how to use AI to draft floor plans quickly, explore layouts, and communicate your vision to designers or vendors. You do not need AutoCAD, SketchUp, or design training. You just need an AI assistant, a rough idea of your space, and basic measurements.
+This guide will walk you through using AI to draft floor plans quickly, explore layouts, and communicate your vision to designers or vendors. You don't need AutoCAD, SketchUp, or design training. You just need an AI assistant, a rough idea of your space, and basic measurements.
+
+Think of AI as a helpful friend who can take your rough space idea and turn it into a clear, organized layout — saving you time and money while still giving you a chance to review and adjust everything.
 
 ## Why Use AI for Floor Plans
 
@@ -228,7 +230,9 @@ Hire a professional for:
 
 ## Conclusion
 
-AI makes floor plan drafting accessible to every event planner, regardless of design skill. You get a text-based layout in minutes instead of hours of software learning or drafting. You still need to verify against venue specs and, for complex events, hire a professional, but AI handles the heavy lifting of ideas and arrangement. Start with your next event, try the prompt in this guide, and see how much time you save.
+AI makes floor plan drafting accessible to every event planner, regardless of design skill. You get a text-based layout in minutes instead of hours of software learning or drafting. You still need to verify against venue specs and, for complex events, hire a professional, but AI handles the heavy lifting of ideas and arrangement.
+
+Start with your next event this week. Try the prompt in this guide, replace the example details with your own, and see how much time you save. Your future self will thank you.
 
 For more guides in this series, see:
 - [AI for Event Schedules](./01-ai-schedules.md)
