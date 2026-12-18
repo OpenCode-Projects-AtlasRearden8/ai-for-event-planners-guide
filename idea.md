@@ -1,0 +1,6 @@
+Problem: Event planners spending 20+ hours manually drafting vendor contracts and schedules, or paying $2,000+ for planning software with features they don't use — e.g., a wedding planner manually typing contract terms from scratch in Google Docs while paying $3,000/year for dedicated software
+Who: New and aspiring event planners managing weddings, conferences, or festivals on limited budgets, often single operators or small teams
+Today: They cope with sticky notes, scattered Excel spreadsheets, and expensive dedicated planning software ($2K+) that requires steep learning curves, leading to missed details, duplicated effort, and high costs
+Alternatives: 1) Trello/Asana for event planning — lacks AI drafting, contract templates, and plain-English guidance; 2) Enterprise planning software like Genius or SOPHIST — costly, complex, not beginner-friendly
+Why this wins: AI assistance reduces contract drafting from hours to minutes, provides step-by-step plain-English lessons, printable checklists, and costs a fraction of enterprise software while covering all event planning aspects
+VERDICT: BUILD
